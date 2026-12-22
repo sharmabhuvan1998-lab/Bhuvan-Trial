@@ -1,6 +1,6 @@
-# PRAGATI Dashboard
+# PRAGATI Corridor Atlas
 
-Interactive dashboard of the agro-logistics interventions on the four HP PRAGATI road corridors. One page for laptop and phone.
+Interactive atlas of the agro-logistics interventions on the four HP PRAGATI road corridors. One page for laptop and phone.
 
 - Green view: https://sharmabhuvan1998-lab.github.io/Bhuvan-Trial/
 - Satellite view: https://sharmabhuvan1998-lab.github.io/Bhuvan-Trial/?view=satellite
